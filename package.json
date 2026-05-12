@@ -1,0 +1,9 @@
+{
+  "name": "jarvis-ai-chat",
+  "version": "1.0.0",
+  "description": "Jarvis AI web chat interface powered by Netlify Functions and OpenAI",
+  "type": "module",
+  "dependencies": {
+    "openai": "^4.82.0"
+  }
+}
